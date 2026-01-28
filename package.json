@@ -1,5 +1,5 @@
 {
-  "name": "cursor10x-mcp",
+  "name": "@iflow-mcp/aurda012_cursor10x-mcp",
   "version": "1.4.1",
   "description": "Memory System for Cursor using MCP - Provides persistent context awareness for Claude",
   "main": "index.js",
@@ -14,7 +14,7 @@
     "prepublishOnly": "npm test"
   },
   "bin": {
-    "cursor10x-mcp": "index.js"
+    "iflow-mcp-aurda012-cursor10x-mcp": "index.js"
   },
   "files": [
     "index.js",
@@ -44,7 +44,6 @@
   "dependencies": {
     "@libsql/client": "^0.5.6",
     "@modelcontextprotocol/sdk": "^1.9.0",
-    "better-sqlite3": "^11.9.1",
     "dotenv": "^16.4.7"
   },
   "devDependencies": {
